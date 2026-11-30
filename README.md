@@ -1,3 +1,4 @@
+
 # Cybersecurity Portfolio
 
 ### SOC Analyst | Blue Team | Cybersecurity
@@ -18,11 +19,11 @@ My primary career goal is to build a strong foundation for a career in Security 
 
 My main areas of focus include:
 
-- **Security Operations:** Understanding SOC workflows, security monitoring, and incident response fundamentals.
+- **Security Operations:** SOC workflows, security monitoring, and incident response fundamentals.
 - **Network Security:** Network enumeration, traffic analysis, protocols, and common network services.
 - **Windows & Linux:** Operating system fundamentals, command-line tools, and system administration.
 - **Threat Detection:** Understanding attack techniques, suspicious activities, and security indicators.
-- **Active Directory:** Learning Windows domain environments and common security weaknesses.
+- **Active Directory:** Windows domain environments and common security weaknesses.
 - **Practical Security Analysis:** Investigating technical findings and understanding their defensive security implications.
 
 ## 🛠️ Technical Skills & Tools
@@ -31,8 +32,8 @@ My main areas of focus include:
 |---|---|
 | Operating Systems | Windows, Linux, Kali Linux |
 | Networking | TCP/IP, DNS, DHCP, Network Fundamentals |
-| Network Analysis | Wireshark, Nmap |
-| Security Tools | Netcat |
+| Network Enumeration | Nmap |
+| Database Technologies | MySQL, MariaDB, SQL |
 | Command Line | Windows CMD, PowerShell, Linux Bash |
 | Directory Services | Active Directory Fundamentals |
 | Version Control | Git, GitHub |
@@ -41,17 +42,18 @@ My main areas of focus include:
 
 ## 🧪 Hands-on Labs & Practice
 
-I believe practical experience is essential for developing cybersecurity skills. I use hands-on environments to strengthen my technical knowledge and understand real-world security concepts.
+I believe practical experience is essential for developing cybersecurity skills. I use hands-on environments to strengthen my technical knowledge and understand security concepts.
 
 ### Hack The Box (HTB)
 
-My current practical learning includes Hack The Box Academy and Starting Point labs.
+My practical learning includes Hack The Box Academy and Starting Point labs.
 
 - Completed foundational HTB Academy modules.
+- Completed the Information Security Foundations Skill Path.
 - Practiced network enumeration and service identification.
 - Explored Linux and Windows environments.
-- Worked with common network services and security vulnerabilities.
-- Documented practical lab activities, commands, and technical findings.
+- Worked with common network services and database technologies.
+- Documented practical lab activities, commands, technical findings, and defensive recommendations.
 
 **Explore my HTB lab documentation:**
 
@@ -66,6 +68,7 @@ My current practical learning includes Hack The Box Academy and Starting Point l
 | Dancing | SMB enumeration and file access |
 | Redeemer | Redis service enumeration |
 | Appointment | Web enumeration and SQL Injection |
+| Sequel | MySQL enumeration and database misconfiguration |
 
 ## 📚 Continuous Learning
 
