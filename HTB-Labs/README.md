@@ -1,9 +1,8 @@
-
 # HTB Labs
 
 Welcome to my Hack The Box (HTB) lab documentation!
 
-This repository documents my hands-on cybersecurity learning journey through HTB Academy and HTB Starting Point, focusing on practical skills in network enumeration, Linux and Windows fundamentals, web application security, and common security vulnerabilities.
+This repository documents my hands-on learning journey through Hack The Box Academy, HTB Starting Point, and HTB Sherlocks, focusing on practical cybersecurity skills, network enumeration, Windows and Linux fundamentals, and security investigations.
 
 My primary goal is to develop practical skills for a career as a **SOC Analyst / Blue Team Analyst**.
 
@@ -11,37 +10,34 @@ My primary goal is to develop practical skills for a career as a **SOC Analyst /
 
 - Develop practical network enumeration skills.
 - Understand common network services and protocols.
-- Practice Linux and Windows fundamentals.
+- Practice Linux and Windows administration.
 - Explore Active Directory environments.
 - Understand common vulnerabilities and attack techniques.
 - Improve security analysis and troubleshooting skills.
-- Learn to identify and investigate security misconfigurations.
-- Develop a foundation in security monitoring and incident detection.
+- Learn how to identify and investigate suspicious activities.
+- Develop practical skills in security monitoring and incident detection.
+- Analyze Windows Event Logs and investigate security incidents.
 
 ## 🧪 Lab Categories
 
 | Category | Description |
 |---|---|
-| [Starting Point](Starting-Point/README.md) | Beginner-friendly practical cybersecurity labs |
+| Starting Point | Beginner-friendly practical labs |
+| Sherlocks | Blue Team investigations, log analysis, and DFIR scenarios |
 
 ## 🛠️ Tools & Technologies
 
 - Kali Linux
 - Nmap
-- MySQL / MariaDB
-- SQL
+- Netcat
+- Wireshark
 - Linux Command Line
 - Windows Command Line
+- Windows PowerShell
+- Windows Event Viewer
 - Git & GitHub
 
-![Kali Linux](https://img.shields.io/badge/Kali_Linux-557C94?style=for-the-badge&logo=kalilinux&logoColor=white)
-![Nmap](https://img.shields.io/badge/Nmap-2E6E9E?style=for-the-badge)
-![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
-![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
-
-*Tools and technologies will be added as I gain practical experience.*
+Tools will be added as I gain practical experience.
 
 ## 📚 Learning Approach
 
@@ -50,16 +46,16 @@ For each lab, I focus on:
 1. Understanding the objective.
 2. Performing enumeration and information gathering.
 3. Identifying services and potential security weaknesses.
-4. Understanding the techniques involved.
-5. Documenting commands, findings, and results.
-6. Exploring security impact and defensive recommendations.
+4. Understanding the underlying techniques.
+5. Analyzing logs and investigating suspicious activity.
+6. Documenting technical findings.
+7. Exploring defensive security and SOC perspectives.
 
 ## 📈 Progress
 
 ### HTB Academy
 
-- Information Security Foundations Skill Path — Completed
-- Foundational modules — Completed
+- Foundational modules completed.
 
 ### HTB Starting Point
 
@@ -68,7 +64,11 @@ For each lab, I focus on:
 | Tier 0 | Meow, Fawn, Dancing, Redeemer |
 | Tier 1 | Appointment, Sequel |
 
-[View Starting Point Lab Documentation](Starting-Point/README.md)
+### HTB Sherlocks
+
+| Lab | Focus | Status |
+|---|---|---|
+| [LogJammer](Sherlocks/LogJammer/) | Windows Event Log Analysis & DFIR | Completed |
 
 ## ⚠️ Disclaimer
 
@@ -78,4 +78,4 @@ All activities are conducted in authorized lab environments. I respect Hack The 
 
 ---
 
-**Learning by doing. Building practical cybersecurity skills, one lab at a time.**
+Learning by doing. Building practical cybersecurity skills, one lab at a time.
