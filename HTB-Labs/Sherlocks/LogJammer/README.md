@@ -4,7 +4,7 @@
 
 This repository documents my investigation of the **LogJammer** Sherlock lab from Hack The Box.
 
-The scenario focuses on Windows Event Log Analysis and Digital Forensics and Incident Response (DFIR). The investigation involved analyzing Windows event logs to identify suspicious user activity, security configuration changes, malware detection, and possible evidence tampering.
+The scenario focuses on Windows Event Log Analysis and Digital Forensics and Incident Response (DFIR). The investigation involved analyzing Windows event logs to identify suspicious user activity, security configuration changes, malware detection, PowerShell execution, and evidence of log tampering.
 
 ## Lab Information
 
@@ -22,9 +22,9 @@ The scenario focuses on Windows Event Log Analysis and Digital Forensics and Inc
 - Investigate Windows Firewall rule modifications.
 - Analyze audit policy changes.
 - Examine scheduled task creation.
-- Investigate Windows Defender malware detection and remediation.
-- Identify PowerShell command execution.
-- Detect cleared Windows Event Logs.
+- Investigate Windows Defender detection and remediation events.
+- Analyze PowerShell command execution.
+- Identify cleared Windows Event Logs.
 
 ## Tools & Technologies
 
@@ -51,17 +51,34 @@ The scenario focuses on Windows Event Log Analysis and Digital Forensics and Inc
 
 ## Investigation Screenshots
 
-Screenshots below document the investigation process and key findings. Sensitive information and challenge answers have been obscured where necessary.
+The following screenshots document the investigation process and selected findings. Sensitive challenge answers and values have been obscured where necessary.
 
-1. First Successful Logon
-2. Firewall Event Analysis
-3. Audit Policy Modification
-4. Scheduled Task Creation
-5. Windows Defender Detection
-6. Antivirus Remediation
-7. PowerShell Command Execution
-8. Event Log Clearing
-9. Sherlock Completion Badge
+### 1. First Successful Logon
+![First Successful Logon](images/01-first-successful-login.png)
+
+### 2. Firewall Rule Modification
+![Firewall Rule Added](images/02-firewall-rule-added.png)
+
+### 3. Audit Policy Modification
+![Audit Policy Change](images/03-audit-policy-change.png)
+
+### 4. Scheduled Task Creation
+![Scheduled Task Created](images/04-scheduled-task-created.png)
+
+### 5. Windows Defender Detection
+![Windows Defender Detection](images/05-windows-defender-detection.png)
+
+### 6. Antivirus Remediation
+![Defender Remediation Action](images/06-defender-remediation-action.png)
+
+### 7. PowerShell Command Execution
+![PowerShell Command Execution](images/07-powershell-command-execution.png)
+
+### 8. Event Log Clearing
+![Event Log Cleared](images/08-event-log-cleared.png)
+
+### 9. Sherlock Completion
+![Sherlock Completion Badge](images/09-sherlock-completion-badge.png)
 
 ## Key Learnings
 
@@ -69,11 +86,11 @@ Screenshots below document the investigation process and key findings. Sensitive
 - Identifying suspicious activity through Windows Event IDs.
 - Investigating persistence mechanisms such as scheduled tasks.
 - Understanding Windows Defender detection and remediation events.
-- Recognizing potential log tampering.
+- Recognizing potential evidence of log tampering.
 - Applying basic DFIR investigation techniques.
 
 ## Completion
 
-Successfully completed the LogJammer Sherlock lab.
+Successfully completed the **LogJammer** Sherlock lab.
 
-This investigation strengthened my practical understanding of Windows event log analysis and digital forensics from a defensive security perspective.
+This investigation strengthened my practical understanding of Windows Event Log Analysis and Digital Forensics from a defensive security perspective.
